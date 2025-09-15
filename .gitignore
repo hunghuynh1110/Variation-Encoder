@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+sftp.json
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data & large assets
+data/
+vae-ex4/ckpts/
+vae-ex4/logs/
+*.out
+
+# Figures (keep only handpicked examples)
+vae-ex4/figs/*
+!vae-ex4/figs/recon_e001.png
+!vae-ex4/figs/interp.png
+!vae-ex4/figs/latent_scatter.png
