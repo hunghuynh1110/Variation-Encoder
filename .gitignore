@@ -2,21 +2,23 @@
 __pycache__/
 *.pyc
 
-# VSCode
-.vscode/
-sftp.json
-
-# Notebooks
-.ipynb_checkpoints/
-
-# Data & large assets
+# Data
 data/
-vae-ex4/ckpts/
-vae-ex4/logs/
-*.out
+*.npy
+*.pt
+*.pth
+*.npz
 
-# Figures (keep only handpicked examples)
+# Logs & checkpoints
+*.out
+*.log
+ckpts/
+logs/
+
+# Figures (ignore all, then unignore selected examples)
+figs/*
 vae-ex4/figs/*
-!vae-ex4/figs/recon_e001.png
 !vae-ex4/figs/interp.png
 !vae-ex4/figs/latent_scatter.png
+!vae-ex4/figs/recon_e001.png
+!vae-ex4/figs/recon_e050.png
